@@ -144,12 +144,50 @@ The project is divided into the following implementation phases.
 
 **Evidence and screenshots:**
 
-- 01-adds-role.png
-- 02-domain-controller.png
-- 03-domain-created.png
-- 04-organizational-units.png
-- 05-employee-accounts.png
-- 06-security-groups.png
+1. AD DS role installation
+![Company Network Topology](Screenshoots/04-Active-Directory/screenshot1.png)
+
+2. Domain Controller and domain
+![Company Network Topology](Screenshoots/04-Active-Directory/screenshot2.png)
+
+
+3. Departmental Organizational Units
+![Company Network Topology](Screenshoots/04-Active-Directory/screenshot3.png)
+
+
+4. IT employee accounts
+![Company Network Topology](Screenshoots/04-Active-Directory/screenshot4.png)
+
+
+5. Finance employee accounts
+![Company Network Topology](Screenshoots/04-Active-Directory/screenshot5.png)
+
+6. HR employee accounts
+![Company Network Topology](Screenshoots/04-Active-Directory/screenshot6.png)
+
+7. Operations employee accounts
+![Company Network Topology](Screenshoots/04-Active-Directory/screenshot7.png)
+
+8. Group membership verification
+
+- show members in GG_IT
+![Company Network Topology](Screenshoots/04-Active-Directory/screenshot8.png)
+
+
+- show members in GG_Finance
+![Company Network Topology](Screenshoots/04-Active-Directory/screenshot9.png)
+
+
+- show members in GG_HR
+![Company Network Topology](Screenshoots/04-Active-Directory/screenshot10.png)
+
+
+- show members in GG_Operations
+![Company Network Topology](Screenshoots/04-Active-Directory/screenshot11.png)
+
+
+
+
 
 ### Phase 4: Domain Joining
 
