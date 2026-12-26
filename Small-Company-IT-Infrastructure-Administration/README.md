@@ -202,9 +202,22 @@ The project is divided into the following implementation phases.
 
 **Evidence and screenshots:**
 
-- 01-client01-domain-joined.png
-- 02-client02-domain-joined.png
-- 03-domain-computers.png
+01 – CLIENT01-PRO domain membership
+![Company Network Topology](Screenshoots/05-Domain-Joining/screenshot1.png)
+
+02 – John Smith domain authentication
+![Company Network Topology](Screenshoots/05-Domain-Joining/screenshot2.png)
+
+03 – Computer account in Workstations OU
+![Company Network Topology](Screenshoots/05-Domain-Joining/screenshot3.png)
+
+04 – IT employee accounts
+![Company Network Topology](Screenshoots/05-Domain-Joining/screenshot4.png)
+
+05 – IT security group membership
+
+![Company Network Topology](Screenshoots/05-Domain-Joining/screenshot5.png)
+
 
 ### Phase 5: DNS Administration
 
@@ -219,10 +232,24 @@ The project is divided into the following implementation phases.
 
 **Evidence and screenshots:**
 
-- 01-dns-role.png
-- 02-forward-lookup-zone.png
-- 03-reverse-lookup-zone.png
-- 04-dns-resolution-test.png
+01 – dns-role.png
+
+![Company Network Topology](Screenshoots/06-DNS/screenshot1.png)
+
+02 – forward-lookup-zone.png
+
+![Company Network Topology](Screenshoots/06-DNS/screenshot2.png)
+
+03 – reverse-lookup-zone.png
+
+![Company Network Topology](Screenshoots/06-DNS/screenshot3.png)
+
+
+04 – dns-resolution-test.png
+
+![Company Network Topology](Screenshoots/06-DNS/screenshot4.png)
+
+
 
 ### Phase 6: DHCP Administration
 
@@ -238,11 +265,45 @@ The project is divided into the following implementation phases.
 
 **Evidence and screenshots:**
 
-- 01-dhcp-role.png
-- 02-dhcp-scope.png
-- 03-dhcp-address-pool.png
-- 04-client01-ip-lease.png
-- 05-client02-ip-lease.png
+1. DHCP Server role installed
+
+![Company Network Topology](Screenshoots/07-DHCP/screenshot1.png)
+
+
+2. DHCP authorization
+
+![Company Network Topology](Screenshoots/07-DHCP/screenshot2.png)
+
+
+3. DHCP scope configuration
+
+![Company Network Topology](Screenshoots/07-DHCP/screenshot3.png)
+
+4. DHCP DNS options
+
+![Company Network Topology](Screenshoots/07-DHCP/screenshot4.png)
+
+5. CLIENT01-PRO automatic IP assignment
+
+![Company Network Topology](Screenshoots/07-DHCP/screenshot6.png)
+
+6. CLIENT02 automatic IP assignment
+
+![Company Network Topology](Screenshoots/07-DHCP/screenshot5.png)
+
+
+7. Client-to-client connectivity
+
+- On CLIENT01-PRO:
+
+![Company Network Topology](Screenshoots/07-DHCP/screenshot7.png)
+
+
+- On CLIENT02:
+
+![Company Network Topology](Screenshoots/07-DHCP/screenshot8.png)
+
+
 
 ### Phase 7: Group Policy Administration
 
