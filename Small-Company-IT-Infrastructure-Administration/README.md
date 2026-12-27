@@ -319,10 +319,67 @@ The project is divided into the following implementation phases.
 
 **Evidence and screenshots:**
 
-- 01-group-policy-management.png
-- 02-security-policy.png
-- 03-desktop-restriction.png
-- 04-gpo-verification.png
+1. Group Policy Management
+
+![Company Network Topology](Screenshoots/08-Group-Policy/screenshot1.png)
+
+2. Password Policy
+
+![Company Network Topology](Screenshoots/08-Group-Policy/screenshot2.png)
+
+3. Account Lockout Policy
+
+![Company Network Topology](Screenshoots/08-Group-Policy/screenshot3.png)
+
+4. Departmental GPOs
+
+![Company Network Topology](Screenshoots/08-Group-Policy/screenshot4.png)
+
+5. Finance Department Restrictions
+
+- Prohibit access to Control Panel and PC settings.
+
+![Company Network Topology](Screenshoots/08-Group-Policy/screenshot5.png)
+
+5. Finance Department Restrictions
+
+- Find the Command Prompt restriction
+
+![Company Network Topology](Screenshoots/08-Group-Policy/screenshot6.png)
+
+7. HR Department Restriction
+
+- Prevent changing desktop background
+
+![Company Network Topology](Screenshoots/08-Group-Policy/screenshot7.png)
+
+8. Operations Department Restriction
+
+- Prevent changing theme
+
+![Company Network Topology](Screenshoots/08-Group-Policy/screenshot8.png)
+
+9. IT Department Restriction
+
+- Prevent changing screen saver
+
+![Company Network Topology](Screenshoots/08-Group-Policy/screenshot9.png)
+
+11. Windows Defender Firewall Policy
+
+- Domain Profile
+
+![Company Network Topology](Screenshoots/08-Group-Policy/screenshot10.png)
+
+- Private Profile
+
+![Company Network Topology](Screenshoots/08-Group-Policy/screenshot11.png)
+
+-  Public profile
+
+![Company Network Topology](Screenshoots/08-Group-Policy/screenshot12.png)
+
+
 
 ### Phase 8: File Server Administration
 
