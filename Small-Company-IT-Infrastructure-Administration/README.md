@@ -394,11 +394,60 @@ The project is divided into the following implementation phases.
 
 **Evidence and screenshots:**
 
-- 01-company-folders.png
-- 02-shared-folders.png
-- 03-ntfs-permissions.png
-- 04-share-permissions.png
-- 05-client-access-test.png
+1. Departmental folders
+
+![Company Network Topology](Screenshoots/09-File-Server/screenshot1.png)
+
+2. NTFS permissions of IT
+
+![Company Network Topology](Screenshoots/09-File-Server/screenshot2.png)
+
+3. NTFS permissions of Finance
+
+![Company Network Topology](Screenshoots/09-File-Server/screenshot3.png)
+
+
+4. NTFS permissions of HR
+
+![Company Network Topology](Screenshoots/09-File-Server/screenshot4.png)
+
+
+5. NTFS permissions of Operations
+
+![Company Network Topology](Screenshoots/09-File-Server/screenshot5.png)
+
+
+
+1. Share permissions of IT
+
+![Company Network Topology](Screenshoots/09-File-Server/screenshot6.png)
+
+
+2. Share permissions of Finance
+
+![Company Network Topology](Screenshoots/09-File-Server/screenshot7.png)
+
+3. Share permissions of HR
+
+![Company Network Topology](Screenshoots/09-File-Server/screenshot8.png)
+
+4. Share permissions of Operations
+
+![Company Network Topology](Screenshoots/09-File-Server/screenshot9.png)
+
+
+5. Network access verification
+
+Log in as COMPANY\dbrown
+
+Open CMD and execute:
+
+dir \\SERVER01\IT
+
+![Company Network Topology](Screenshoots/09-File-Server/screenshot10.png)
+
+
+
 
 ### Phase 9: Remote Administration
 
