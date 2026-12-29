@@ -97,9 +97,15 @@ The project is divided into the following implementation phases.
 
 ![Company Network Topology](Screenshoots/02-Windows-Server-Installation/screenshots1.png)
 
+
+
 ![Company Network Topology](Screenshoots/02-Windows-Server-Installation/screenshots2.png)
 
+
+
 ![Company Network Topology](Screenshoots/02-Windows-Server-Installation/screenshots3.png)
+
+
 
 ![Company Network Topology](Screenshoots/02-Windows-Server-Installation/screenshots4.png)
 
@@ -121,9 +127,15 @@ The project is divided into the following implementation phases.
 
 ![Company Network Topology](Screenshoots/03-Client-Installation/screenshoot1.png)
 
+
+
 ![Company Network Topology](Screenshoots/03-Client-Installation/screenshoot2.png)
 
+
+
 ![Company Network Topology](Screenshoots/03-Client-Installation/screenshoot3.png)
+
+
 
 ![Company Network Topology](Screenshoots/03-Client-Installation/screenshoot4.png)
 
@@ -145,44 +157,70 @@ The project is divided into the following implementation phases.
 **Evidence and screenshots:**
 
 1. AD DS role installation
+
 ![Company Network Topology](Screenshoots/04-Active-Directory/screenshot1.png)
 
+
+
 2. Domain Controller and domain
+
 ![Company Network Topology](Screenshoots/04-Active-Directory/screenshot2.png)
 
 
+
 3. Departmental Organizational Units
+
 ![Company Network Topology](Screenshoots/04-Active-Directory/screenshot3.png)
 
 
+
 4. IT employee accounts
+
 ![Company Network Topology](Screenshoots/04-Active-Directory/screenshot4.png)
 
 
+
 5. Finance employee accounts
+
 ![Company Network Topology](Screenshoots/04-Active-Directory/screenshot5.png)
 
+
+
 6. HR employee accounts
+
 ![Company Network Topology](Screenshoots/04-Active-Directory/screenshot6.png)
 
+
+
 7. Operations employee accounts
+
 ![Company Network Topology](Screenshoots/04-Active-Directory/screenshot7.png)
+
+
 
 8. Group membership verification
 
 - show members in GG_IT
+
 ![Company Network Topology](Screenshoots/04-Active-Directory/screenshot8.png)
 
 
+
 - show members in GG_Finance
+
 ![Company Network Topology](Screenshoots/04-Active-Directory/screenshot9.png)
 
 
+
 - show members in GG_HR
+
 ![Company Network Topology](Screenshoots/04-Active-Directory/screenshot10.png)
 
 
+
+
 - show members in GG_Operations
+
 ![Company Network Topology](Screenshoots/04-Active-Directory/screenshot11.png)
 
 
@@ -202,17 +240,33 @@ The project is divided into the following implementation phases.
 
 **Evidence and screenshots:**
 
+
+
 01 – CLIENT01-PRO domain membership
+
 ![Company Network Topology](Screenshoots/05-Domain-Joining/screenshot1.png)
 
+
+
+
 02 – John Smith domain authentication
+
 ![Company Network Topology](Screenshoots/05-Domain-Joining/screenshot2.png)
 
+
+
+
 03 – Computer account in Workstations OU
+
 ![Company Network Topology](Screenshoots/05-Domain-Joining/screenshot3.png)
 
+
+
 04 – IT employee accounts
+
 ![Company Network Topology](Screenshoots/05-Domain-Joining/screenshot4.png)
+
+
 
 05 – IT security group membership
 
@@ -232,17 +286,25 @@ The project is divided into the following implementation phases.
 
 **Evidence and screenshots:**
 
+
+
 01 – dns-role.png
 
 ![Company Network Topology](Screenshoots/06-DNS/screenshot1.png)
+
+
 
 02 – forward-lookup-zone.png
 
 ![Company Network Topology](Screenshoots/06-DNS/screenshot2.png)
 
+
+
 03 – reverse-lookup-zone.png
 
 ![Company Network Topology](Screenshoots/06-DNS/screenshot3.png)
+
+
 
 
 04 – dns-resolution-test.png
@@ -265,9 +327,13 @@ The project is divided into the following implementation phases.
 
 **Evidence and screenshots:**
 
+
+
 1. DHCP Server role installed
 
 ![Company Network Topology](Screenshoots/07-DHCP/screenshot1.png)
+
+
 
 
 2. DHCP authorization
@@ -275,21 +341,31 @@ The project is divided into the following implementation phases.
 ![Company Network Topology](Screenshoots/07-DHCP/screenshot2.png)
 
 
+
+
 3. DHCP scope configuration
 
 ![Company Network Topology](Screenshoots/07-DHCP/screenshot3.png)
+
+
 
 4. DHCP DNS options
 
 ![Company Network Topology](Screenshoots/07-DHCP/screenshot4.png)
 
+
+
 5. CLIENT01-PRO automatic IP assignment
 
 ![Company Network Topology](Screenshoots/07-DHCP/screenshot6.png)
 
+
+
 6. CLIENT02 automatic IP assignment
 
 ![Company Network Topology](Screenshoots/07-DHCP/screenshot5.png)
+
+
 
 
 7. Client-to-client connectivity
@@ -297,6 +373,8 @@ The project is divided into the following implementation phases.
 - On CLIENT01-PRO:
 
 ![Company Network Topology](Screenshoots/07-DHCP/screenshot7.png)
+
+
 
 
 - On CLIENT02:
@@ -319,21 +397,35 @@ The project is divided into the following implementation phases.
 
 **Evidence and screenshots:**
 
+
+
 1. Group Policy Management
 
 ![Company Network Topology](Screenshoots/08-Group-Policy/screenshot1.png)
+
+
+
 
 2. Password Policy
 
 ![Company Network Topology](Screenshoots/08-Group-Policy/screenshot2.png)
 
+
+
+
 3. Account Lockout Policy
 
 ![Company Network Topology](Screenshoots/08-Group-Policy/screenshot3.png)
 
+
+
+
 4. Departmental GPOs
 
 ![Company Network Topology](Screenshoots/08-Group-Policy/screenshot4.png)
+
+
+
 
 5. Finance Department Restrictions
 
@@ -341,11 +433,18 @@ The project is divided into the following implementation phases.
 
 ![Company Network Topology](Screenshoots/08-Group-Policy/screenshot5.png)
 
+
+
+
 5. Finance Department Restrictions
 
 - Find the Command Prompt restriction
 
 ![Company Network Topology](Screenshoots/08-Group-Policy/screenshot6.png)
+
+
+
+
 
 7. HR Department Restriction
 
@@ -353,11 +452,19 @@ The project is divided into the following implementation phases.
 
 ![Company Network Topology](Screenshoots/08-Group-Policy/screenshot7.png)
 
+
+
+
+
 8. Operations Department Restriction
 
 - Prevent changing theme
 
 ![Company Network Topology](Screenshoots/08-Group-Policy/screenshot8.png)
+
+
+
+
 
 9. IT Department Restriction
 
@@ -365,15 +472,24 @@ The project is divided into the following implementation phases.
 
 ![Company Network Topology](Screenshoots/08-Group-Policy/screenshot9.png)
 
+
+
+
+
 11. Windows Defender Firewall Policy
+
 
 - Domain Profile
 
 ![Company Network Topology](Screenshoots/08-Group-Policy/screenshot10.png)
 
+
+
 - Private Profile
 
 ![Company Network Topology](Screenshoots/08-Group-Policy/screenshot11.png)
+
+
 
 -  Public profile
 
@@ -394,22 +510,36 @@ The project is divided into the following implementation phases.
 
 **Evidence and screenshots:**
 
+
+
 1. Departmental folders
 
 ![Company Network Topology](Screenshoots/09-File-Server/screenshot1.png)
 
+
+
+
 2. NTFS permissions of IT
 
 ![Company Network Topology](Screenshoots/09-File-Server/screenshot2.png)
+
+
+
 
 3. NTFS permissions of Finance
 
 ![Company Network Topology](Screenshoots/09-File-Server/screenshot3.png)
 
 
+
+
+
 4. NTFS permissions of HR
 
 ![Company Network Topology](Screenshoots/09-File-Server/screenshot4.png)
+
+
+
 
 
 5. NTFS permissions of Operations
@@ -418,22 +548,31 @@ The project is divided into the following implementation phases.
 
 
 
+
 1. Share permissions of IT
 
 ![Company Network Topology](Screenshoots/09-File-Server/screenshot6.png)
+
+
 
 
 2. Share permissions of Finance
 
 ![Company Network Topology](Screenshoots/09-File-Server/screenshot7.png)
 
+
+
 3. Share permissions of HR
 
 ![Company Network Topology](Screenshoots/09-File-Server/screenshot8.png)
 
+
+
 4. Share permissions of Operations
 
 ![Company Network Topology](Screenshoots/09-File-Server/screenshot9.png)
+
+
 
 
 5. Network access verification
@@ -462,15 +601,21 @@ dir \\SERVER01\IT
 **Evidence and screenshots:**
 
 
+
+
 1. Enable Remote Desktop
 
 ![Company Network Topology](Screenshoots/10-Remote-Administration/screenshot1.png)
 
 
 
+
+
 2. Remote Desktop firewall rule
 
 ![Company Network Topology](Screenshoots/10-Remote-Administration/screenshot2.png)
+
+
 
 
 
@@ -482,15 +627,21 @@ dir \\SERVER01\IT
 
 
 
+
+
 4. Successful RDP connection
 
 ![Company Network Topology](Screenshoots/10-Remote-Administration/screenshot5.png)
 
 
 
+
+
 5. Configure PowerShell Remoting
 
 ![Company Network Topology](Screenshoots/10-Remote-Administration/screenshot6.png)
+
+
 
 
 6. Test PowerShell Remoting
