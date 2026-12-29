@@ -461,9 +461,43 @@ dir \\SERVER01\IT
 
 **Evidence and screenshots:**
 
-- 01-rdp-configuration.png
-- 02-rdp-connection.png
-- 03-powershell-remoting.png
+
+1. Enable Remote Desktop
+
+![Company Network Topology](Screenshoots/10-Remote-Administration/screenshot1.png)
+
+
+
+2. Remote Desktop firewall rule
+
+![Company Network Topology](Screenshoots/10-Remote-Administration/screenshot2.png)
+
+
+
+ 3. Restrict remote access to authorized users
+
+![Company Network Topology](Screenshoots/10-Remote-Administration/screenshot3.png)
+
+![Company Network Topology](Screenshoots/10-Remote-Administration/screenshot4.png)
+
+
+
+4. Successful RDP connection
+
+![Company Network Topology](Screenshoots/10-Remote-Administration/screenshot5.png)
+
+
+
+5. Configure PowerShell Remoting
+
+![Company Network Topology](Screenshoots/10-Remote-Administration/screenshot6.png)
+
+
+6. Test PowerShell Remoting
+
+![Company Network Topology](Screenshoots/10-Remote-Administration/screenshot7.png)
+
+
 
 ### Phase 10: Security Administration
 
